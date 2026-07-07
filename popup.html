@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <span class="brand">PhishGuard</span>
+        <span id="hostname" class="hostname">—</span>
+      </header>
+
+      <section id="scoreSection" class="score-section">
+        <div id="riskBadge" class="risk-badge low">LOW RISK</div>
+        <div class="meter-track">
+          <div id="meterFill" class="meter-fill"></div>
+        </div>
+        <div id="scoreLabel" class="score-label">Score: 0 / 100</div>
+      </section>
+
+      <section id="reasonsSection" class="reasons-section">
+        <p id="reasonsEmpty" class="reasons-empty">No suspicious indicators detected.</p>
+        <ul id="reasonsList" class="reasons-list"></ul>
+      </section>
+
+      <footer>
+        <span id="statusLine">Analyzing current tab…</span>
+      </footer>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
